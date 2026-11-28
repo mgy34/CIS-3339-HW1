@@ -1,17 +1,20 @@
 {
-  "name": "cis3339-homework1",
+  "name": "cis3339-frontend",
   "version": "1.0.0",
   "private": true,
-  "workspaces": [
-    "backend",
-    "frontend"
-  ],
+  "type": "module",
   "scripts": {
-    "build": "npm run build --workspace frontend",
-    "start": "npm start --workspace backend",
-    "dev": "npm run dev --workspace frontend"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "engines": {
-    "node": ">=22"
+  "dependencies": {
+    "pinia": "^3.0.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.3",
+    "vite": "^6.1.0"
   }
 }
