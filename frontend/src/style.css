@@ -1,0 +1,119 @@
+/* Keep the original template's plain headings, forms and tables. */
+body {
+    margin: 12px;
+    background: white;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+}
+
+nav {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+nav a {
+    color: #551a8b;
+}
+
+nav a.router-link-active {
+    font-weight: bold;
+}
+
+main {
+    max-width: 900px;
+}
+
+section {
+    margin-bottom: 24px;
+}
+
+fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+input, select, button {
+    font-size: 1rem;
+    box-sizing: border-box;
+    padding: 3px 5px;
+    max-width: 100%;
+}
+
+input {
+    width: 200px;
+}
+
+select {
+    min-width: 180px;
+    max-width: min(100%, 420px);
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: default;
+}
+
+:focus-visible {
+    outline: 2px solid #2258a5;
+    outline-offset: 2px;
+}
+
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    margin-top: 8px;
+}
+
+table {
+    border: 1px solid #777;
+    border-spacing: 2px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 4px 6px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.feedback p {
+    margin: 8px 0;
+}
+
+.success {
+    color: #176329;
+}
+
+.error {
+    color: #a32020;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .form-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    input, select {
+        width: 100%;
+        min-width: 0;
+    }
+}
